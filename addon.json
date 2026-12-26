@@ -3,7 +3,7 @@
   "author": "tettou771",
   "license": "MIT",
   "category": "utilities",
-  "platforms": ["macos", "windows", "linux"],
+  "platforms": ["macos", "windows", "linux", "web"],
   "keywords": [
     "geo",
     "gps",

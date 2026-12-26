@@ -19,6 +19,7 @@
 #include "tcxLatLon.h"
 
 #include <ctime>
+#include <filesystem>
 #include <string>
 #include <vector>
 
@@ -69,7 +70,7 @@ struct GpxFile {
 };
 
 // Parse a .gpx file on disk / a GPX document already in memory.
-GpxFile loadGpx (const std::string& path);
+GpxFile loadGpx (const std::filesystem::path& path);
 GpxFile parseGpx(const std::string& xml);
 
 } // namespace tcx::geo

@@ -97,7 +97,7 @@ static GpxFile parseDoc(const pugi::xml_document& doc) {
     return out;
 }
 
-GpxFile loadGpx(const std::string& path) {
+GpxFile loadGpx(const std::filesystem::path& path) {
     pugi::xml_document doc;
     if (!doc.load_file(path.c_str())) return {};
     return parseDoc(doc);
